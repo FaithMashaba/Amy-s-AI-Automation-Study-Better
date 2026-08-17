@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+python-jose
+passlib[bcrypt]
+bcrypt
+openai
+pydantic
+email-validator
+PyPDF2
